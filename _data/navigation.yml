@@ -1,1 +1,4 @@
+# Links in the top bar. Add more entries the same way.
 main:
+  - title: "CV"
+    url: /files/Orlie_Fepou_CV.pdf

@@ -9,11 +9,11 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Orlie Fepou | Cryptography & Cybersecurity"
+title                    : "Orlie Fepou | Cryptography & Side Channels"
 title_separator          : "-"
 name                     : Orlie Fepou
-description              : &description "Orlie Fepou - Cryptography & Post-Quantum Security"
-url                      : https://orlie123.github.io/
+description              : &description "Orlie Fepou - side-channel analysis of post-quantum cryptography. Incoming PhD student at Aarhus University."
+url                      : https://orlie123.github.io
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "orlie123/orlie123.github.io"
 
@@ -25,11 +25,11 @@ author:
   avatar           : "profile.png"
   name             : "Orlie Fepou"
   pronouns         : 
-  bio              : "Research intern at MPI-SP. Post-quantum cryptography, side-channel analysis, belief propagation."
-  location         : "Bochum, Germany"
-  employer         : "Max Planck Institute for Security and Privacy"
+  bio              : "Incoming PhD student at Aarhus University. Side-channel analysis of post-quantum cryptography, belief propagation."
+  location         : "Aarhus, Denmark"
+  employer         : "Aarhus University"
   uri              : # URL
-  email            : "orlie.fepou@mpi-sp.org" 
+  email            : "orliefepou@cs.au.dk" 
 
   # Academic websites
   academia         : # URL
@@ -124,7 +124,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
