@@ -7,29 +7,30 @@ redirect_from:
   - /about.html
 ---
 
-I am an incoming PhD student at **Aarhus University** (starting December 2026), supervised by [Julius Hermelink](https://juliusjh.github.io/) and [Claudio Orlandi](https://cs.au.dk/~orlandi/). I work on side-channel analysis of post-quantum cryptography.
+I am a PhD student at **Aarhus University**, starting in December 2026, supervised by [Julius Hermelink](https://juliusjh.github.io/) and [Claudio Orlandi](https://cs.au.dk/~orlandi/). My research focuses on bridging algebraic and statistical techniques in side-channel analysis of post-quantum cryptographic schemes, particularly lattice-based cryptography.
 
-Since June 2026 I have been a research intern at the [Max Planck Institute for Security and Privacy (MPI-SP)](https://www.mpi-sp.org/) in Bochum, Germany. Before that, I completed my MSc in Cybersecurity and Mathematical Cryptology at the University of Bamenda, Cameroon, under the supervision of [Julius Hermelink](https://juliusjh.github.io/), [Peter Schwabe](https://cryptojedi.org/peter/index.shtml) and [Emmanuel Fouotsa](https://www.linkedin.com/in/pr-emmanuel-fouotsa-7b9b8123/), and my BSc in Mathematics at the University of Douala.
+From June to November 2026, I completed a research internship in the [Cryptographic Engineering (EPOQC) group](https://epoqc.mpi-sp.org/), led by [Peter Schwabe](https://cryptojedi.org/peter/index.shtml), at the [Max Planck Institute for Security and Privacy (MPI-SP)](https://www.mpi-sp.org/) in Bochum, Germany.
 
-My thesis built *fully soft-analytic* plaintext-checking oracle attacks on **ML-KEM**, the new post-quantum standard. Instead of forcing every noisy side-channel measurement into a hard yes or no, the attack keeps it as a probability and lets belief propagation on a factor graph do the reasoning.
+Previously, I obtained an MSc in Cybersecurity and Mathematical Cryptology from the University of Bamenda, Cameroon, in July 2026. My Master's research was conducted under the supervision of Julius Hermelink, Peter Schwabe and [Emmanuel Fouotsa](https://www.linkedin.com/in/pr-emmanuel-fouotsa-7b9b8123/). I also hold a BSc in Mathematics from the University of Douala, Cameroon.
 
+My Master's thesis, titled *Fully Soft-Analytic Plaintext-Checking Oracle Attacks on ML-KEM*, explored improving the query complexity and noise tolerance of plaintext-checking oracle attacks against ML-KEM through a fully analytic approach based on belief propagation.
+
+**[Read my Master's thesis (PDF)](/files/thesis.pdf)**
 ## Research interests
 
-- Post-quantum cryptography
+- Post-quantum cryptography (Mainly Lattice-based cryptography & Code-based cryptography)
 - Side-channel analysis
-- Belief propagation
-- Lattice-based cryptography
-- Code-based cryptography
+- Algebraic Cryptanalysis
 - Zero-knowledge proofs
 
 ## Current work
 
-- **Fully Soft-Analytic Plaintext-Checking Oracle Attacks on ML-KEM** (paper in preparation). Keeping side-channel information probabilistic end to end lets plaintext-checking oracle attacks on ML-KEM recover the key with fewer queries and much more tolerance for noise. [MSc defence slides (PDF)](/files/msc-defence-slides.pdf)
-- **A unified factor graph for side-channel attacks** (ongoing). A Python and Rust framework that builds one factor graph for the whole attack: secret coefficients, oracle queries and leakage. It now also models masking countermeasures, so we can test how much protection they really give.
+- Re-implemented my Master's thesis in Rust. We are currently working towards turning the results into a research paper!
+- Exploring frameworks for Learning With Errors (LWE) with side channel information frameworks
 
 ## News
 
-- **December 2026**: Starting my PhD at Aarhus University, supervised by Julius Hermelink and Claudio Orlandi.
+- **December 2026**: Started my PhD at Aarhus University, supervised by Julius Hermelink and Claudio Orlandi.
 - **November 2026**: Completed the Thought-Leadership Writing Story Boot Camp for Max Planck scientists (Rhea Wessel, Institute for Thought Leadership) with a Gold certificate. [Certificate (PDF)](/files/thought-leadership-certificate.pdf)
 - **October 2026**: Talk at Sparkling Science, MPI-SP: *Fully Soft-Analytic Plaintext-Checking Oracle Attacks on ML-KEM*.
 - **October 2026**: Attended CHES 2026 (Conference on Cryptographic Hardware and Embedded Systems).
@@ -37,13 +38,13 @@ My thesis built *fully soft-analytic* plaintext-checking oracle attacks on **ML-
 - **August 2026**: Selected participant at the School on Arithmetic, Geometry and Algorithms, Addis Ababa, Ethiopia (fully funded by the University of Groningen and the University of Amsterdam, ICTP-backed).
 - **July 2026**: MSc thesis defended with First Class Honours, top student of my cohort.
 - **June 2026**: Started a research internship at MPI-SP, Bochum, Germany.
-- **January 2026**: Received my Entrepreneurship & Innovation certificate from [Turacos](https://www.turacos.ch/), where I won the prize for best elevator pitch.
+
 
 ## Education
 
 - **PhD**, Aarhus University, 2026–present
-- **MSc in Cybersecurity and Mathematical Cryptology**, University of Bamenda, 2024–2026. Full scholarship, First Class Honours, top student of the cohort.
-- **BSc in Mathematics**, University of Douala, 2021–2024. First Class Honours (Très bien), top student of the class.
+- **MSc in Cybersecurity and Mathematical Cryptology**, University of Bamenda, 2024–2026. Full scholarship, First Class Honours.
+- **BSc in Mathematics**, University of Douala, 2021–2024. First Class Honours (Très bien).
 
 ## Honours
 
