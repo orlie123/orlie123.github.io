@@ -22,7 +22,7 @@ repository               : "orlie123/orlie123.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "pfp.jpg"
+  avatar           : "images/pfp.jpg"
   name             : "Orlie Fepou"
   pronouns         : 
   bio              : " PhD student in Cryptography and Cryptology at Aarhus University. Side-channel analysis in post-quantum cryptography."
