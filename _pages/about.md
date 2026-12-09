@@ -11,7 +11,7 @@ I am a PhD student at **Aarhus University**, starting in December 2026, supervis
 
 From June to November 2026, I completed a research internship in the [Cryptographic Engineering (EPOQC) group](https://epoqc.mpi-sp.org/), led by [Peter Schwabe](https://cryptojedi.org/peter/index.shtml), at the [Max Planck Institute for Security and Privacy (MPI-SP)](https://www.mpi-sp.org/) in Bochum, Germany.
 
-Previously, I obtained an MSc in Cybersecurity and Mathematical Cryptology from the University of Bamenda, Cameroon, in July 2026. My Master's research was conducted under the supervision of Julius Hermelink, Peter Schwabe and [Emmanuel Fouotsa](https://www.linkedin.com/in/pr-emmanuel-fouotsa-7b9b8123/). I also hold a BSc in Mathematics from the University of Douala, Cameroon.
+I Completed my MSc in Cybersecurity and Mathematical Cryptology from the University of Bamenda, Cameroon, in July 2026 remotely while interning at MPI-SP. My Master's research was conducted under the supervision of Julius Hermelink, Peter Schwabe and [Emmanuel Fouotsa](https://www.linkedin.com/in/pr-emmanuel-fouotsa-7b9b8123/). I also hold a BSc in Mathematics from the University of Douala, Cameroon.
 
 My Master's thesis, titled *Fully Soft-Analytic Plaintext-Checking Oracle Attacks on ML-KEM*, explored improving the query complexity and noise tolerance of plaintext-checking oracle attacks against ML-KEM through a fully analytic approach based on belief propagation.
 
